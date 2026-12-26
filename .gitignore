@@ -1,0 +1,11 @@
+# Never commit credentials or runtime exports
+.env
+.env.*
+!.env.example
+*.token
+credentials*
+secrets*
+exports/
+raw/
+private-data/
+.obsidian/
